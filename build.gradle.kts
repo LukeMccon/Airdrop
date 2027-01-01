@@ -133,7 +133,7 @@ dependencies {
     
     // Plugin dependencies
     compileOnly("net.luckperms:api:5.5")
-    compileOnly("net.milkbowl.vault:VaultUnlockedAPI:2.20")
+    compileOnly("net.milkbowl.vault:VaultUnlockedAPI:2.21")
     testCompileOnly("net.luckperms:api:5.5")
     testRuntimeOnly("net.luckperms:api:5.5")
     
@@ -142,7 +142,7 @@ dependencies {
     
     // Test dependencies
     testImplementation("io.papermc.paper:paper-api:$supportedPaperApiVersion")
-    testImplementation("net.milkbowl.vault:VaultUnlockedAPI:2.20")
+    testImplementation("net.milkbowl.vault:VaultUnlockedAPI:2.21")
     testImplementation(platform("org.junit:junit-bom:$supportedJUnitVersion"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testImplementation("org.yaml:snakeyaml:2.7")
